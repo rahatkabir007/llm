@@ -5,7 +5,7 @@ import { ReactNode } from 'react';
 
 import { cn } from '../lib/cn';
 
-type ButtonTone = 'primary' | 'ghost' | 'default';
+type ButtonTone = 'primary' | 'ghost' | 'default' | 'dark';
 
 export function TextInput(props: InputProps) {
   return (
@@ -68,6 +68,7 @@ const toneStyles: Record<ButtonTone, string> = {
   primary: '!bg-brand-blue !border-brand-blue hover:!bg-brand-blue/90 !text-white shadow-sm',
   ghost: '!bg-neutral-50 !border-neutral-200 hover:!border-neutral-300 hover:!text-ink',
   default: '!bg-white !border-neutral-200 hover:!border-neutral-300',
+  dark: '!bg-black !border-black !text-white hover:!bg-black/90 shadow-sm',
 };
 
 export function ActionButton({
