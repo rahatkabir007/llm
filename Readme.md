@@ -1,4 +1,4 @@
-# A1010 Frontend
+# LLM
 
 React + Vite + TypeScript single-page app using Redux Toolkit Query for API calls.
 
