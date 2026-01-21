@@ -228,12 +228,12 @@ export function ConversationDetailView({ detail }: ConversationDetailProps) {
             </div>
           )}
 
-          <div className="bg-black text-white rounded-2xl px-4 py-3 flex items-center justify-between">
+          <div className="bg-neutral-100 rounded-2xl px-4 py-3 flex items-center justify-between border border-neutral-200">
             <div className="flex items-center gap-2 text-sm">
               <Wand2 size={16} />
               <span>Send Message</span>
             </div>
-            <ActionButton tone="primary" onClick={sendDraft} className="!bg-white !text-black !border-white">
+            <ActionButton tone="primary" onClick={sendDraft}>
               Send
             </ActionButton>
           </div>
